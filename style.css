@@ -126,14 +126,17 @@ p{margin:0 0 1em}
 /* ---------- hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;background:var(--teal)}
 .hero-media{position:absolute;inset:0;z-index:-2}
+.hero-media picture{display:block;width:100%;height:100%}
 .hero-media img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero::after{
   content:"";position:absolute;inset:0;z-index:-1;
   background:
-    linear-gradient(180deg,rgba(9,38,36,.55) 0%,rgba(9,38,36,.30) 38%,rgba(9,38,36,.82) 100%);
+    linear-gradient(100deg,rgba(7,32,30,.88) 0%,rgba(7,32,30,.72) 34%,rgba(7,32,30,.38) 62%,rgba(7,32,30,.10) 100%),
+    linear-gradient(180deg,rgba(9,38,36,.35) 0%,rgba(9,38,36,.10) 42%,rgba(9,38,36,.70) 100%);
 }
 .hero-inner{padding:104px 0 56px;color:#fff;max-width:660px}
-.hero h1{color:#fff;text-wrap:balance}
+.hero h1{color:#fff;text-wrap:balance;text-shadow:0 2px 18px rgba(4,24,22,.35)}
+.hero p,.hero .gu{text-shadow:0 1px 12px rgba(4,24,22,.45)}
 .hero .gu{display:block;color:#cfe7e1;margin-top:14px;font-size:1rem}
 .hero p{color:rgba(255,255,255,.9);margin-top:18px;font-size:1.03rem;max-width:46ch}
 .hero .eyebrow{color:#e9dcc2}
